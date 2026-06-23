@@ -17,11 +17,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 from typing import Dict, List, Any, Tuple, Callable
 import sys
 
-# Add path to Python scripts directory if needed
-try:
-    sys.path.append(r'C:\Users\Shaheer\AppData\Roaming\Python\Python313\Scripts')
-except:
-    pass
+
 
 # ==================== AI ENHANCEMENTS ====================
 
